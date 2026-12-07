@@ -165,6 +165,25 @@
       "original_filename": "exec-0d39b703-0d55-4e07-b303-132a1157c23b.png",
       "sha256": "019a8acdbe54068e8df2160b15428737685f87939345c4e779420a02cd4abb0b",
       "blob": "47243d4a88bc72475d48d6b15d29beee4bcf55a2"
+    },
+    {
+      "id": "NOELLE-MASTER-010",
+      "path": "02-master-face/NOELLE-MASTER-010.png",
+      "description": "标准正面全身定妆照",
+      "approval": "Ryan 已确认定稿",
+      "reference": "NOELLE-MASTER-001",
+      "additional_references": [
+        "NOELLE-MASTER-004",
+        "NOELLE-MUSIC-002",
+        "NOELLE-MASTER-009"
+      ],
+      "generation_id": null,
+      "width": 1024,
+      "height": 1536,
+      "size_bytes": 1954721,
+      "original_filename": "exec-796a6bb7-c523-415d-92f0-7409a603d7b4.png",
+      "sha256": "b8d74fbe0bcc345da6bcfb3737be8db09073b435a1708b726b8d27eb39a27726",
+      "blob": "e0dd63eb6d2efb28b40d74a9033da63dadd702ff"
     }
   ]
 }
