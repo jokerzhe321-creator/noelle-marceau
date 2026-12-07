@@ -201,6 +201,24 @@
       "original_filename": "exec-e291d9bf-ace9-421c-b409-e12aeca7c826.png",
       "sha256": "ecf76b7d5536de553c155882af7935d189e6fb77ef596649226d3de8c7c2de90",
       "blob": "53fb322b886e8aefcc14f74702dc01b5c9556c9d"
+    },
+    {
+      "id": "NOELLE-FASHION-001",
+      "path": "04-fashion/NOELLE-FASHION-001.png",
+      "description": "酒红色露肩缎面礼服，剧院门口全身照",
+      "approval": "Ryan 已确认定稿",
+      "reference": "NOELLE-MASTER-001",
+      "additional_references": [
+        "NOELLE-MASTER-004",
+        "NOELLE-MASTER-010"
+      ],
+      "generation_id": null,
+      "width": 1024,
+      "height": 1536,
+      "size_bytes": 2068597,
+      "original_filename": "exec-3d723c64-e9cd-46e6-bfe8-966362e215a7.png",
+      "sha256": "2a77f88097e853d49aebca3a050d484d1ef15f361f48fb86a997b268be2571a8",
+      "blob": "f2611b6c0a5041a6351ab5b23adc026309c29e7b"
     }
   ]
 }

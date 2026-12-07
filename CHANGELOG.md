@@ -19,3 +19,5 @@
 归档[标准全身照](02-master-face/NOELLE-MASTER-010.png)，编号 NOELLE-MASTER-010。七张标准定妆照（004–010）已齐备。
 
 归档[自然微笑](03-expressions/NOELLE-EXPRESSION-001.png)，编号 NOELLE-EXPRESSION-001。
+
+归档[酒红色露肩缎面礼服](04-fashion/NOELLE-FASHION-001.png)，编号 NOELLE-FASHION-001。
