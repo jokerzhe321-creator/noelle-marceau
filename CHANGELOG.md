@@ -5,3 +5,5 @@
 [五张原始 PNG 的提交](https://github.com/jokerzhe321-creator/noelle-marceau/commit/62f56ddbb81c110b672364f3f04575d823266d82)。三张定妆照、两张歌手照，逐张尺寸、字节数与哈希见 [资产索引](assets-index.json)。
 
 归档 Ryan 确认的 [高清正面自然表情照](02-master-face/NOELLE-MASTER-004.png)，编号 NOELLE-MASTER-004。
+
+归档[左侧约 45° 定妆照](02-master-face/NOELLE-MASTER-005.png)，编号 NOELLE-MASTER-005。

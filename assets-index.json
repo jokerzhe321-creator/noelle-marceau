@@ -81,6 +81,21 @@
       "original_filename": "exec-1043070b-5876-4f2c-a2b4-41b1c93e0077.png",
       "sha256": "83e0feceed46dfeb3ded00eb13f8841f0b28725f0c08883397ef0af50c6c82f8",
       "blob": "34f33f4e1b5b7ae8c8b11a2463453ab7ecf15841"
+    },
+    {
+      "id": "NOELLE-MASTER-005",
+      "path": "02-master-face/NOELLE-MASTER-005.png",
+      "description": "左侧约 45° 定妆照（人物左脸朝向镜头）",
+      "approval": "Ryan 已确认继续归档",
+      "reference": "NOELLE-MASTER-001",
+      "additional_reference": "NOELLE-MASTER-004",
+      "generation_id": null,
+      "width": 1122,
+      "height": 1402,
+      "size_bytes": 2386444,
+      "original_filename": "exec-98c21243-0b3e-41f5-ba8c-d6d8a49a5698.png",
+      "sha256": "4bc50f443ccd7e5d65839acee7bb80f0bd6c3238a3fa5dac0f9029a2819313b2",
+      "blob": "4594147fe9710253d081f3ab1ec84ced3af28aa8"
     }
   ]
 }

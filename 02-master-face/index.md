@@ -8,3 +8,4 @@
 | [NOELLE-MASTER-003](../02-master-face/NOELLE-MASTER-003.png) | 侧身回眸定妆照 | 4646cbde-66c1-41c9-a990-8173201fbd24 |
 | [NOELLE-MUSIC-002](../06-music/NOELLE-MUSIC-002.png) | 全身舞台定妆照 | 4c9b358d-2add-471b-bcc8-af0c40e30257 |
 | [NOELLE-MASTER-004](NOELLE-MASTER-004.png) | 正面自然表情，已确认 | 未提供 |
+| [NOELLE-MASTER-005](NOELLE-MASTER-005.png) | 左侧约 45°，已确认 | 未提供 |
