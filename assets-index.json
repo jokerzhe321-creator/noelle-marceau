@@ -111,6 +111,24 @@
       "original_filename": "exec-c37f0182-5917-4c53-b654-b6ec53e42a6b.png",
       "sha256": "15805d6911755ee7a23a5bf12819978df629224d63fd79b2e68f24e31ca8ff71",
       "blob": "06dbc438f179326bdbb5a707bab2019e9d7da7cd"
+    },
+    {
+      "id": "NOELLE-MASTER-007",
+      "path": "02-master-face/NOELLE-MASTER-007.png",
+      "description": "左侧 90° 标准侧脸定妆照",
+      "approval": "Ryan 已确认继续归档",
+      "reference": "NOELLE-MASTER-001",
+      "additional_references": [
+        "NOELLE-MASTER-004",
+        "NOELLE-MASTER-005"
+      ],
+      "generation_id": null,
+      "width": 1122,
+      "height": 1402,
+      "size_bytes": 2174992,
+      "original_filename": "exec-97abd53f-f20d-459d-a331-728c2b269cc3.png",
+      "sha256": "8abe6eac01f7f91071ecde34d107ed288c474484c728d8d6bee27258b12e2f90",
+      "blob": "e699a3ef51c21624d2bf316e7b20498acb8c09a7"
     }
   ]
 }
