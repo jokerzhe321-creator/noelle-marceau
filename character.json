@@ -1,0 +1,38 @@
+{
+  "name": "Noelle Marceau",
+  "name_zh": "诺艾尔",
+  "fictional": true,
+  "version": "1.0",
+  "identity_status": "user_approved",
+  "nationality": "French (fictional)",
+  "city": "Nice",
+  "age_range": [
+    28,
+    32
+  ],
+  "languages": [
+    "Mandarin",
+    "English"
+  ],
+  "roles": [
+    "AI singer",
+    "VAELON ambassador"
+  ],
+  "debut": "此生未与你白头",
+  "appearance": {
+    "hair": "chestnut brown",
+    "eyes": "hazel brown",
+    "skin": "warm light complexion",
+    "features": "natural full brows, defined nose and jaw, full lips, cheek beauty mark"
+  },
+  "master": {
+    "id": "NOELLE-MASTER-001",
+    "generation_id": "da04632f-2b9c-4dde-acd6-5e8c7d165e42",
+    "upload_status": "pending"
+  },
+  "second_image": {
+    "id": "NOELLE-MUSIC-001",
+    "generation_id": "fc654c01-9f15-44be-a0ef-b03f908a54c6",
+    "upload_status": "pending"
+  }
+}
