@@ -184,6 +184,23 @@
       "original_filename": "exec-796a6bb7-c523-415d-92f0-7409a603d7b4.png",
       "sha256": "b8d74fbe0bcc345da6bcfb3737be8db09073b435a1708b726b8d27eb39a27726",
       "blob": "e0dd63eb6d2efb28b40d74a9033da63dadd702ff"
+    },
+    {
+      "id": "NOELLE-EXPRESSION-001",
+      "path": "03-expressions/NOELLE-EXPRESSION-001.png",
+      "description": "自然微笑",
+      "approval": "Ryan 确认可用",
+      "reference": "NOELLE-MASTER-001",
+      "additional_references": [
+        "NOELLE-MASTER-004"
+      ],
+      "generation_id": null,
+      "width": 1122,
+      "height": 1402,
+      "size_bytes": 2481596,
+      "original_filename": "exec-e291d9bf-ace9-421c-b409-e12aeca7c826.png",
+      "sha256": "ecf76b7d5536de553c155882af7935d189e6fb77ef596649226d3de8c7c2de90",
+      "blob": "53fb322b886e8aefcc14f74702dc01b5c9556c9d"
     }
   ]
 }
