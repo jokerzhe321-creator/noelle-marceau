@@ -9,3 +9,4 @@
 | [NOELLE-MUSIC-002](../06-music/NOELLE-MUSIC-002.png) | 全身舞台定妆照 | 4c9b358d-2add-471b-bcc8-af0c40e30257 |
 | [NOELLE-MASTER-004](NOELLE-MASTER-004.png) | 正面自然表情，已确认 | 未提供 |
 | [NOELLE-MASTER-005](NOELLE-MASTER-005.png) | 左侧约 45°，已确认 | 未提供 |
+| [NOELLE-MASTER-006](NOELLE-MASTER-006.png) | 右侧约 45°，已确认 | 未提供 |

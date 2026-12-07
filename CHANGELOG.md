@@ -7,3 +7,5 @@
 归档 Ryan 确认的 [高清正面自然表情照](02-master-face/NOELLE-MASTER-004.png)，编号 NOELLE-MASTER-004。
 
 归档[左侧约 45° 定妆照](02-master-face/NOELLE-MASTER-005.png)，编号 NOELLE-MASTER-005。
+
+归档[右侧约 45° 定妆照](02-master-face/NOELLE-MASTER-006.png)，编号 NOELLE-MASTER-006。
