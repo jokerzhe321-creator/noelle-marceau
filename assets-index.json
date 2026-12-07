@@ -1,0 +1,72 @@
+{
+  "character_version": "1.0",
+  "image_commit": "62f56ddbb81c110b672364f3f04575d823266d82",
+  "generation_id_source": "项目交接记录。中文原图按创建顺序、画面及原仓库说明对应。",
+  "assets": [
+    {
+      "id": "NOELLE-MASTER-001",
+      "path": "02-master-face/NOELLE-MASTER-001.png",
+      "description": "永久面容母版（原版带字宣传照）",
+      "generation_id": "da04632f-2b9c-4dde-acd6-5e8c7d165e42",
+      "original_filename": "a_cinematic_promotional_portrait_a_close_up_mediu.png",
+      "source": "诺艾尔：光影中的虚拟歌手.png",
+      "size_bytes": 2293957,
+      "width": 1254,
+      "height": 1254,
+      "sha256": "3cb3e77f7a1209fe18b853c80129557dd98e87bd7c00ff856b5e618b4ebe99c6",
+      "blob": "28e4fa46ee85961a87155ad6e342232cdb80d65e"
+    },
+    {
+      "id": "NOELLE-MUSIC-001",
+      "path": "06-music/NOELLE-MUSIC-001.png",
+      "description": "歌手近景照",
+      "generation_id": "fc654c01-9f15-44be-a0ef-b03f908a54c6",
+      "original_filename": "a_cinematic_close_up_portrait_of_a_young_adult_wom.png",
+      "source": "暖光下的歌者肖像.png",
+      "size_bytes": 2155296,
+      "width": 1086,
+      "height": 1448,
+      "sha256": "8f0b0b0b263f1bf9458d4618ba9cd127015ee6efbf92d75897a57189878df979",
+      "blob": "5d1beba637455454eddf725ad06e048c4f1842fa"
+    },
+    {
+      "id": "NOELLE-MASTER-002",
+      "path": "02-master-face/NOELLE-MASTER-002.png",
+      "description": "接近正面的定妆照",
+      "generation_id": "beb7dddd-e770-4c06-bbba-55115ef94ad3",
+      "original_filename": "a_close_up_cinematic_studio_portrait_of_a_young_a.png",
+      "source": "复古麦克风旁的璀璨肖像.png",
+      "size_bytes": 2355142,
+      "width": 1199,
+      "height": 1312,
+      "sha256": "eee0de3b5f40f236addcf95027c9de18c8cac0fe4efcbaa70011cb52c8cb6ddb",
+      "blob": "06191527b5fea75841568a95655bc4f37d88cecd"
+    },
+    {
+      "id": "NOELLE-MASTER-003",
+      "path": "02-master-face/NOELLE-MASTER-003.png",
+      "description": "侧身回眸定妆照",
+      "generation_id": "4646cbde-66c1-41c9-a990-8173201fbd24",
+      "original_filename": "a_close_up_cinematic_portrait_of_the_same_young_wo.png",
+      "source": "诺艾尔的暖光录音棚肖像.png",
+      "size_bytes": 2326497,
+      "width": 1199,
+      "height": 1312,
+      "sha256": "4d8df06965359ac1736ad4424805b0b8e9b8bb82652c0de2ad22805653a47dc6",
+      "blob": "ae72aab52dcea3b4585ed9df1e2197692f09a376"
+    },
+    {
+      "id": "NOELLE-MUSIC-002",
+      "path": "06-music/NOELLE-MUSIC-002.png",
+      "description": "全身舞台定妆照",
+      "generation_id": "4c9b358d-2add-471b-bcc8-af0c40e30257",
+      "original_filename": "a_cinematic_studio_stage_portrait_scene_a_glamoro.png",
+      "source": "复古麦克风旁的黑缎礼服歌者.png",
+      "size_bytes": 1909902,
+      "width": 1024,
+      "height": 1536,
+      "sha256": "9ca5f60527f9c1e9240cdec2bc8166708d813ffe1e866a40032d4bd4f1b3b78b",
+      "blob": "a87705b246decfe410c46f4afb157b285661e1c8"
+    }
+  ]
+}

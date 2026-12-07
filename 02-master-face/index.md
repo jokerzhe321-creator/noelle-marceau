@@ -1,8 +1,9 @@
-# Portrait inventory
+# 诺艾尔 V1.0 定妆与歌手照
 
-| ID | Generation ID | Status |
+| 编号 | 用途 | 生成 ID |
 |---|---|---|
-| NOELLE-MASTER-001 | da04632f-2b9c-4dde-acd6-5e8c7d165e42 | approved master; PNG pending |
-| NOELLE-MUSIC-001 | fc654c01-9f15-44be-a0ef-b03f908a54c6 | generated; PNG pending |
-| NOELLE-MASTER-002 | beb7dddd-e770-4c06-bbba-55115ef94ad3 | near-frontal; PNG pending |
-| NOELLE-MASTER-003 | 4646cbde-66c1-41c9-a990-8173201fbd24 | three-quarter over shoulder, not true profile; PNG pending |
+| [NOELLE-MASTER-001](../02-master-face/NOELLE-MASTER-001.png) | 永久面容母版（原版带字宣传照） | da04632f-2b9c-4dde-acd6-5e8c7d165e42 |
+| [NOELLE-MUSIC-001](../06-music/NOELLE-MUSIC-001.png) | 歌手近景照 | fc654c01-9f15-44be-a0ef-b03f908a54c6 |
+| [NOELLE-MASTER-002](../02-master-face/NOELLE-MASTER-002.png) | 接近正面的定妆照 | beb7dddd-e770-4c06-bbba-55115ef94ad3 |
+| [NOELLE-MASTER-003](../02-master-face/NOELLE-MASTER-003.png) | 侧身回眸定妆照 | 4646cbde-66c1-41c9-a990-8173201fbd24 |
+| [NOELLE-MUSIC-002](../06-music/NOELLE-MUSIC-002.png) | 全身舞台定妆照 | 4c9b358d-2add-471b-bcc8-af0c40e30257 |

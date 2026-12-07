@@ -28,11 +28,16 @@
   "master": {
     "id": "NOELLE-MASTER-001",
     "generation_id": "da04632f-2b9c-4dde-acd6-5e8c7d165e42",
-    "upload_status": "pending"
+    "upload_status": "archived",
+    "path": "02-master-face/NOELLE-MASTER-001.png",
+    "blob_sha": "28e4fa46ee85961a87155ad6e342232cdb80d65e"
   },
   "second_image": {
     "id": "NOELLE-MUSIC-001",
     "generation_id": "fc654c01-9f15-44be-a0ef-b03f908a54c6",
-    "upload_status": "pending"
-  }
+    "upload_status": "archived",
+    "path": "06-music/NOELLE-MUSIC-001.png",
+    "blob_sha": "5d1beba637455454eddf725ad06e048c4f1842fa"
+  },
+  "assets_index": "assets-index.json"
 }

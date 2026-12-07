@@ -1,0 +1,5 @@
+# 归档记录
+
+## 2026-12-08 · V1.0
+
+[五张原始 PNG 的提交](https://github.com/jokerzhe321-creator/noelle-marceau/commit/62f56ddbb81c110b672364f3f04575d823266d82)。三张定妆照、两张歌手照，逐张尺寸、字节数与哈希见 [资产索引](assets-index.json)。

@@ -4,4 +4,4 @@ Use the approved NOELLE-MASTER-001 image as the primary visual reference, not te
 
 命名：NOELLE-{SERIES}-{NUMBER}.png。系列 MASTER, EXPRESSION, FASHION, GOLF, MUSIC, LIFESTYLE。
 
-母版及歌手图目前待上传。
+母版及歌手图见 [资产索引](assets-index.json)。母版保留原有排字，后续单张照片不加字。
