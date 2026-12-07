@@ -237,6 +237,24 @@
       "original_filename": "exec-8975e89d-a84c-41c6-9edd-a9763fa7b3b9.png",
       "sha256": "efc258acc5b0fa6bca9691faffb579e57e94724cc171cc8ae33e07d47dbdec2f",
       "blob": "0c27fc77d7f6b3c8a0144d40db05ad832b8c45ec"
+    },
+    {
+      "id": "NOELLE-GOLF-001",
+      "path": "05-golf/NOELLE-GOLF-001.png",
+      "description": "海岸发球台 · 象牙白无袖 Polo 与墨绿百褶裙裤",
+      "approval": "Ryan 已确认定稿",
+      "reference": "NOELLE-MASTER-001",
+      "additional_references": [
+        "NOELLE-MASTER-004",
+        "NOELLE-MASTER-010"
+      ],
+      "generation_id": null,
+      "width": 1024,
+      "height": 1536,
+      "size_bytes": 2637532,
+      "original_filename": "exec-9bc996b7-4ba9-48e9-9704-0e7ad61858c9.png",
+      "sha256": "6ebade040ae0115ad7ce00ab208a0488c8178a1683fe5a305914d226acc43589",
+      "blob": "1fc49ce1e0190e0108ab80e9910fe3e17d4c1a72"
     }
   ]
 }

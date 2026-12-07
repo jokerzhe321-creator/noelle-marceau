@@ -23,3 +23,5 @@
 归档[酒红色露肩缎面礼服](04-fashion/NOELLE-FASHION-001.png)，编号 NOELLE-FASHION-001。
 
 归档[香槟金细肩带低背长裙](04-fashion/NOELLE-FASHION-002.png)，编号 NOELLE-FASHION-002。
+
+归档[海岸发球台](05-golf/NOELLE-GOLF-001.png)，编号 NOELLE-GOLF-001。
