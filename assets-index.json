@@ -67,6 +67,20 @@
       "height": 1536,
       "sha256": "9ca5f60527f9c1e9240cdec2bc8166708d813ffe1e866a40032d4bd4f1b3b78b",
       "blob": "a87705b246decfe410c46f4afb157b285661e1c8"
+    },
+    {
+      "id": "NOELLE-MASTER-004",
+      "path": "02-master-face/NOELLE-MASTER-004.png",
+      "description": "高清正面自然表情照",
+      "approval": "Ryan 已确认",
+      "reference": "NOELLE-MASTER-001",
+      "generation_id": null,
+      "width": 1122,
+      "height": 1402,
+      "size_bytes": 2350044,
+      "original_filename": "exec-1043070b-5876-4f2c-a2b4-41b1c93e0077.png",
+      "sha256": "83e0feceed46dfeb3ded00eb13f8841f0b28725f0c08883397ef0af50c6c82f8",
+      "blob": "34f33f4e1b5b7ae8c8b11a2463453ab7ecf15841"
     }
   ]
 }
