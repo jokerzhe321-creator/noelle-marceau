@@ -12,3 +12,4 @@
 | [NOELLE-MASTER-006](NOELLE-MASTER-006.png) | 右侧约 45°，已确认 | 未提供 |
 | [NOELLE-MASTER-007](NOELLE-MASTER-007.png) | 左侧 90°，已确认 | 未提供 |
 | [NOELLE-MASTER-008](NOELLE-MASTER-008.png) | 右侧 90°，已确认 | 未提供 |
+| [NOELLE-MASTER-009](NOELLE-MASTER-009.png) | 自然光半身照，已确认 | 未提供 |

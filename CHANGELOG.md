@@ -13,3 +13,5 @@
 归档[左侧 90° 定妆照](02-master-face/NOELLE-MASTER-007.png)，编号 NOELLE-MASTER-007。
 
 归档[右侧 90° 定妆照](02-master-face/NOELLE-MASTER-008.png)，编号 NOELLE-MASTER-008。
+
+归档[自然光半身照](02-master-face/NOELLE-MASTER-009.png)，编号 NOELLE-MASTER-009。

@@ -147,6 +147,24 @@
       "original_filename": "exec-e14b3bb1-1a61-459b-ba4a-31738bc6465e.png",
       "sha256": "d1f27569cc2c3c7c2f529fa29b22d6f5ca80ad44618945f3f814433d251e47ec",
       "blob": "a8634e033134d9ecc9b9e30f9683b713f768a089"
+    },
+    {
+      "id": "NOELLE-MASTER-009",
+      "path": "02-master-face/NOELLE-MASTER-009.png",
+      "description": "窗边自然光半身定妆照",
+      "approval": "Ryan 已确认继续归档",
+      "reference": "NOELLE-MASTER-001",
+      "additional_references": [
+        "NOELLE-MASTER-004",
+        "NOELLE-MUSIC-002"
+      ],
+      "generation_id": null,
+      "width": 1122,
+      "height": 1402,
+      "size_bytes": 2375242,
+      "original_filename": "exec-0d39b703-0d55-4e07-b303-132a1157c23b.png",
+      "sha256": "019a8acdbe54068e8df2160b15428737685f87939345c4e779420a02cd4abb0b",
+      "blob": "47243d4a88bc72475d48d6b15d29beee4bcf55a2"
     }
   ]
 }
