@@ -219,6 +219,24 @@
       "original_filename": "exec-3d723c64-e9cd-46e6-bfe8-966362e215a7.png",
       "sha256": "2a77f88097e853d49aebca3a050d484d1ef15f361f48fb86a997b268be2571a8",
       "blob": "f2611b6c0a5041a6351ab5b23adc026309c29e7b"
+    },
+    {
+      "id": "NOELLE-FASHION-002",
+      "path": "04-fashion/NOELLE-FASHION-002.png",
+      "description": "香槟金细肩带低背长裙，钢琴旁侧后方全身照",
+      "approval": "Ryan 已确认定稿",
+      "reference": "NOELLE-MASTER-001",
+      "additional_references": [
+        "NOELLE-MASTER-004",
+        "NOELLE-MASTER-010"
+      ],
+      "generation_id": null,
+      "width": 1024,
+      "height": 1536,
+      "size_bytes": 2127548,
+      "original_filename": "exec-8975e89d-a84c-41c6-9edd-a9763fa7b3b9.png",
+      "sha256": "efc258acc5b0fa6bca9691faffb579e57e94724cc171cc8ae33e07d47dbdec2f",
+      "blob": "0c27fc77d7f6b3c8a0144d40db05ad832b8c45ec"
     }
   ]
 }
